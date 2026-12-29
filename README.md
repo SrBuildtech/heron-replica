@@ -1,7 +1,7 @@
-# Heron AI — unofficial homepage study
+# Heron AI homepage study
 
-Run with python3 -m http.server 8000 and visit http://localhost:8000. GSAP is bundled locally. No account, data collection or backend.
+Unofficial static adaptation of the supplied saved homepage. Serve the repository root with python3 -m http.server 8300. No build required.
 
-Reference: https://www.awwwards.com/sites/heron-ai (Heron AI showcase). The elevation is a still from the featured homepage demonstration https://assets.awwwards.com/awards/element/2026/08/6a855a9f94b32142123656.mp4. Artwork, branding and reference copy belong to their respective owners. No redistribution license is asserted. Obtain permission before reuse.
+The page uses the captured Webflow stylesheet, saved graphics and client libraries. Additional fonts and artwork come from the Webflow CDN references. The animation module and pixel mask come from the public heronai-bp.netlify.app URLs referenced in the export. All brand, code and artwork rights remain with the respective owners.
 
-Independent HTML/CSS, Canvas and GSAP implementation. Motion, mobile layouts, labels, diagrams and sections are approximations. External links point to the original site and are unverified. No Webflow source, original application or additional pages are included.
+The archived hover and split-text states were reset. The loader is hidden, third-party tracking tags removed, remote script and form connections restricted, and the newsletter form disabled. Other pages are external links. This does not include a Webflow project or the Heron application backend.
