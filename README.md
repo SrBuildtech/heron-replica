@@ -1,4 +1,10 @@
-# Heron AI homepage study
+# SR BUILD TECH design preview
+
+The public site uses SR BUILD TECH branding. Contact and newsletter submission are disabled, resource cards are previews, and the three policy pages are drafts. The product routes are /chat-widget/ and /dashboard/. This branding change does not transfer any ownership.
+
+## Source attribution and implementation history
+
+Heron AI homepage study by Bearplus (original design and content)
 
 Unofficial static adaptation of the supplied saved homepage. Serve the repository root with python3 -m http.server 8300. No build required.
 
