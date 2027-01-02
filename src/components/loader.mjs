@@ -154,7 +154,7 @@ export function loader(route) {
         `</div>`,
         route === "home" ? `<div class="loading-logo">` :
           `<div class="loading-logo w-variant-fba54ddd-97c8-9a89-542d-4ccbd15ff994">`,
-          `<img alt="SR BUILD TECH" class="sr-img" src="/assets/sr-mark.svg"/>`,
+          `<img alt="SR BUILD TECH" class="sr-img" src="/assets/srb-header.svg"/>`,
         `</div>`,
         route === "home" ? `<div class="loading-bg bg-global">` :
           `<div class="loading-bg w-variant-fba54ddd-97c8-9a89-542d-4ccbd15ff994 bg-global">`,
