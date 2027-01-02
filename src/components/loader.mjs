@@ -4,13 +4,11 @@ export function loader(route) {
   return [
     route === "home" ? `<loading-wrap class="web-component" data-wf--loading--variant="home">` :
       `<loading-wrap class="web-component" data-wf--loading--variant="other-page">`,
-      route === "home" ? `<div class="loading loaded">` :
-        `<div class="loading loaded" style="display: none;">`,
+      `<div class="loading active">`,
         route === "home" ? `<div class="loading-progress">` :
           `<div class="loading-progress w-variant-fba54ddd-97c8-9a89-542d-4ccbd15ff994" style="display: none;">`,
           `<div class="loading-progress-inner">`,
-            route === "home" ? `<div class="loading-progress-item-wrap" style="width: 100%;">` :
-              `<div class="loading-progress-item-wrap">`,
+            `<div class="loading-progress-item-wrap">`,
               `<div class="loading-progress-item item-top">`,
               `</div>`,
               `<div class="loading-progress-item item-bot">`,
@@ -18,8 +16,7 @@ export function loader(route) {
             `</div>`,
             `<div class="loading-progress-text">`,
               `<div class="txt txt-font-mono txt-12">`,
-                route === "home" ? `<span class="loading-progress-txt-percent">100` :
-                  `<span class="loading-progress-txt-percent">0`,
+                `<span class="loading-progress-txt-percent">0`,
                 `</span>%`,
               `</div>`,
             `</div>`,
@@ -50,7 +47,7 @@ export function loader(route) {
             `</div>`,
           `</div>`,
         `</div>`,
-        route === "home" ? `<div class="loading-main" style="clip-path: polygon(0% 0%, 100% 0%, 100% 0%, 0% 0%, 0% 100%, 100% 100%, 100% 100%, 0% 100%);">` :
+        route === "home" ? `<div class="loading-main">` :
           `<div class="loading-main w-variant-fba54ddd-97c8-9a89-542d-4ccbd15ff994" style="display: none;">`,
           `<div class="loading-inner" data-cursor="hidden">`,
             `<div class="loading-content">`,

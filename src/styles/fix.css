@@ -1,5 +1,4 @@
 @import url("./footer.css");
-.loading{display:none!important}
 :root{--ph-mask-image:url("/assets/pixel-mask.svg")!important}
 .header-menu-item:not(:hover):not(:focus-visible) .btn-fill-bg{opacity:0}
 .header-menu-item:not(:hover):not(:focus-visible) .btn-fill{background-color:transparent!important}
@@ -10,3 +9,26 @@
 .sr-policy{grid-column:1/-1;max-width:84rem;padding:8rem 2rem;min-height:54vh}
 .sr-policy>*{margin-bottom:2rem}
 @media(max-width:767px){.header-logo-item.item-txt{width:11rem}.header-logo-item.bg-global{width:2.6rem}.sr-policy{padding:5rem 1.5rem}}
+
+/* Keep the homepage mark inside the original animated reveal. */
+[data-wf--loading--variant="home"] .loading-main::before {
+  content: "";
+  position: absolute;
+  top: 1.6rem;
+  left: 3.2rem;
+  width: 4rem;
+  height: 4rem;
+  background: url("/assets/srb-header.svg") center/contain no-repeat;
+}
+/* Let the secondary loader finish before the runtime hides its wrapper. */
+[data-wf--loading--variant="other-page"] .loading.active:not(.loaded) {
+  display: flex !important;
+}
+/* Use the existing opacity transition when the runtime requests dismissal. */
+[data-wf--loading--variant="other-page"] .loading.active[style*="display: none"] {
+  opacity: 0;
+  pointer-events: none;
+}
+/* Never trap the page behind the overlay if the animation script fails. */
+.loading.active:not(.loaded) { animation: loader-timeout 0s 15s forwards; }
+@keyframes loader-timeout { to { visibility: hidden; pointer-events: none; } }
