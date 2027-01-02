@@ -1,3 +1,4 @@
+import { monogram } from "./monogram.mjs"
 import * as graphics from '../graphics.mjs'
 
 export function footer(route) {
@@ -143,13 +144,10 @@ export function footer(route) {
                 `</div>`,
                 `<div class="footer-logo-inner full">`,
                   `<div class="ic-embed w-embed">`,
-                    graphics.svg6,
+                    monogram(),
                     `
 `,
                   `</div>`,
-                `</div>`,
-                `<div class="footer-logo-inner sketch">`,
-                  `<img alt="" class="img-basic img-fill" loading="lazy" src="/assets/6a685b5a07a3038b09d2a9d4.svg"/>`,
                 `</div>`,
               `</div>`,
               `<div class="line line-horizital bot left right">`,
