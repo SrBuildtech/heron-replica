@@ -2,3 +2,9 @@
 :root{--ph-mask-image:url("assets/pixel-mask.svg")!important}
 .header-menu-item:not(:hover):not(:focus-visible) .btn-fill-bg{opacity:0}
 .header-menu-item:not(:hover):not(:focus-visible) .btn-fill{background-color:transparent!important}
+/* Keep the drafting artwork visible at rest, including touch screens. */
+.footer-img-inner.bg-global{height:auto;aspect-ratio:2571/566;padding:0}
+.footer-img-inner .hidden-tb{display:block!important;position:absolute;inset:0}
+.footer-img-inner .footer-img-item.hidden-dsk{display:none!important}
+.footer-img-inner .ink-mask-img.main{visibility:visible!important;opacity:1!important}
+.footer-img-inner .ink-mask-img.main img{object-fit:contain}
