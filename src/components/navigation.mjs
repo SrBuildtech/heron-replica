@@ -11,7 +11,7 @@ export function navigation(route) {
               `<div class="header-logo-inner">`,
                 route === "home" ? `<a aria-current="page" class="header-logo-item bg-global w-inline-block w--current" href="/">` :
                   `<a aria-current="" class="header-logo-item bg-global w-inline-block" data-barba-prevent="self" href="/">`,
-                  `<img alt="Home" class="sr-img" src="/assets/sr-mark.svg"/>`,
+                  `<img alt="Home" class="sr-img" src="/assets/srb-header.svg"/>`,
                 `</a>`,
                 route === "home" ? `<a aria-current="page" class="header-logo-item item-txt w-inline-block w--current" href="/">` :
                   `<a aria-current="" class="header-logo-item item-txt w-inline-block" data-barba-prevent="self" href="/">`,

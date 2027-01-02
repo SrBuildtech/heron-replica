@@ -1,0 +1,10 @@
+<svg color="#25251f" role="img" aria-label="SRB" viewBox="0 0 320 320" width="100%" style="clip-path:polygon(50% .875%,92.66% 25.4375%,92.66% 74.5625%,50% 99.125%,7.34% 74.5625%,7.34% 25.4375%)" fill-rule="evenodd" xmlns="http://www.w3.org/2000/svg"><g data-letter="S">
+    <path opacity="0" fill="#fa3600" d="M28 84L160 160L160 190.4L62.32 134.16L62.32 164.56L160 220.8L160 312L28 236L28 205.6L125.68 261.84L125.68 231.44L28 175.2Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" pointer-events="none" d="M28 84L160 160L160 190.4L62.32 134.16L62.32 164.56L160 220.8L160 312L28 236L28 205.6L125.68 261.84L125.68 231.44L28 175.2Z"/>
+  </g><g data-letter="R">
+    <path opacity="0" fill="#fa3600" d="M28 84L160 8L239.2 53.6L203.56 74.12L292 84L249.76 108.32L161.32 98.44L141.52 109.84L194.32 140.24L160 160ZM88.72 79.44L152.08 42.96L178.48 58.16L115.12 94.64Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" pointer-events="none" d="M28 84L160 8L239.2 53.6L203.56 74.12L292 84L249.76 108.32L161.32 98.44L141.52 109.84L194.32 140.24L160 160ZM88.72 79.44L152.08 42.96L178.48 58.16L115.12 94.64Z"/>
+  </g><g data-letter="B">
+    <path opacity="0" fill="#fa3600" d="M160 160L292 84L292 143.28L270.88 172.16L292 176.72L292 236L160 312ZM194.32 170.64L257.68 134.16L257.68 164.56L194.32 201.04ZM194.32 231.44L257.68 194.96L257.68 225.36L194.32 261.84Z"/>
+    <path fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" pointer-events="none" d="M160 160L292 84L292 143.28L270.88 172.16L292 176.72L292 236L160 312ZM194.32 170.64L257.68 134.16L257.68 164.56L194.32 201.04ZM194.32 231.44L257.68 194.96L257.68 225.36L194.32 261.84Z"/>
+  </g></svg>
