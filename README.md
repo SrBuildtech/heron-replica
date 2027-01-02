@@ -9,3 +9,7 @@ The archived hover and split-text states were reset. The loader is hidden, third
 ## Additional saved pages
 
 The Contact, Resources and Terms routes use saved Webflow markup and shared local assets. Contact inputs and submissions are disabled. Resource articles and pages without supplied HTML remain external. Two missing article thumbnails (The Hidden Cost of Repetitive Modeling and Common BIM Modeling Mistakes) use alternate illustrations from the homepage.
+
+## Product, pricing and policy pages
+
+The Chat Widget, Dashboard, Pricing, Privacy Policy and Cookie Policy pages are static exports. The Chat Widget uses four Dashboard illustrations in place of missing files (Illust 23, 26, 24 and 27). About Us and individual resource articles still link to the original site. The product demonstrations do not provide live AI services.
