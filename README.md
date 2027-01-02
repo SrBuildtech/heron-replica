@@ -5,3 +5,7 @@ Unofficial static adaptation of the supplied saved homepage. Serve the repositor
 The page uses the captured Webflow stylesheet, saved graphics and client libraries. Additional fonts and artwork come from the Webflow CDN references. The animation module and pixel mask come from the public heronai-bp.netlify.app URLs referenced in the export. All brand, code and artwork rights remain with the respective owners.
 
 The archived hover and split-text states were reset. The loader is hidden, third-party tracking tags removed, remote script and form connections restricted, and the newsletter form disabled. Other pages are external links. This does not include a Webflow project or the Heron application backend.
+
+## Additional saved pages
+
+The Contact, Resources and Terms routes use saved Webflow markup and shared local assets. Contact inputs and submissions are disabled. Resource articles and pages without supplied HTML remain external. Two missing article thumbnails (The Hidden Cost of Repetitive Modeling and Common BIM Modeling Mistakes) use alternate illustrations from the homepage.

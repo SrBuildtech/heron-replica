@@ -1,5 +1,5 @@
 .loading{display:none!important}
-:root{--ph-mask-image:url("assets/pixel-mask.svg")!important}
+:root{--ph-mask-image:url("/assets/pixel-mask.svg")!important}
 .header-menu-item:not(:hover):not(:focus-visible) .btn-fill-bg{opacity:0}
 .header-menu-item:not(:hover):not(:focus-visible) .btn-fill{background-color:transparent!important}
 /* Keep the drafting artwork visible at rest, including touch screens. */
