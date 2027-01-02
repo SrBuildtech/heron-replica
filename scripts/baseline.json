@@ -1,5 +1,5 @@
 {
-  "about-us/index.html": "fba49ca3446c6f101b947a1ec216c3df85b5bfe6c0f4458d563a636dd293c78f",
+  "about-us/index.html": "3ef36f6ce47fa77fc0ec1c13ad1a1d78f673c84f392410b16550de8f62b38b4c",
   "assets/68faf70718094e7433046fcc_bg-deco.svg": "a78ad8cc3f5636fa252136860e013f388d30f5af29ea2b4c0c2cc2068faf77f0",
   "assets/6900476d411e3ea05889428f_bg.svg": "9cba6f56ae69e856fff396839ac3b5705daf52f4a904df0053cd57a633ad96d7",
   "assets/690b187088225fb99f274165_hero-bg.png": "9cac4e5b95133c0e0c9093875517834114efe5f81702d595dbfcdd8bb92bd4bd",
@@ -131,17 +131,17 @@
   "assets/sr-review.svg": "602af68438bde8c4e73ca5a53ef75587ab734442f5ad4fb47f66011320e4bbbe",
   "assets/sr-word.svg": "cd73933085755bf0632daa933fccdd74cc0bad56b3d1ee6ddd35f1b2897a0ef1",
   "assets/swiper-bundle.min.js": "985f1224c0eeec99d367a9db35e58e44b21e7eb9ce45831b15b4c108e41fd97f",
-  "chat-widget/index.html": "2478145f692eb2240db9c08fe60860805bd366ab8427258fc4e480c972294981",
-  "contact-us/index.html": "9d14b9db9862d3ba197bd2c9fb3be2d21c84e0ac070ffe128401ea778a1c2d7b",
-  "cookie-policy/index.html": "b24da01d0ed7fa40d493a3232fd2ce48252ad2bd256497c36711c612c99fab6c",
-  "dashboard/index.html": "489d4a6a98970d419f7f028a93899e47c293fc3351fcd4209b58ee2a8d4fcff3",
+  "chat-widget/index.html": "71a2a920b6bc97e912bd53308a1d72b4e4c8208ea6ceab6111de7dcf4b4b3f8a",
+  "contact-us/index.html": "4795725b7019b8e9e91704e222f00f961387bd0c79bdddb439c616f97573eeeb",
+  "cookie-policy/index.html": "4349318acc3e00c8c80c2f68fe8daff2f5434f6c47949d2e7bc5a6910405533a",
+  "dashboard/index.html": "d75e878fa4799a4f53aed8f94c1413a556c722dff4a5c776a0148db41cedf39f",
   "fix.css": "3f47564fcec6667841730f9468ae7d6a95ba52a988d04d3cae81d254e4460b54",
   "footer.css": "19939887ea6dc3494618b6c191c04d84e26e46925d8ee34f382acd3d48678682",
-  "index.html": "81d7e072aaa5b9d3018f4806e7972ed5eac37e036a451533840a2b8d7c837008",
+  "index.html": "7b1825ac4aa38b73ca94f9749d6e9d55f0a3bbebdd813d6c603a4777a4695694",
   "main.css": "5bbd98bf14d2aab66932fe65b832128787be8b1033453a17dad2de406e4df8dc",
   "motion.js": "4df9a16dcfa62ba0f1d75b84c9e3a06a8239c884f626b6769571c9d24cc3a513",
-  "pricing/index.html": "afa834f6c78ae06b44b36e4a36720e1555d35fef4d903876ee6fb199e8d9904c",
-  "privacy-policy/index.html": "a32753ed118b1874e57bd924a0be1d3256529e93911f27748888824c4171a357",
-  "resources/index.html": "ab38f2e88e1cfd5424e39a9bcab6e8a15e035b858df0b7c391d56a1198a552b7",
-  "terms-and-conditions/index.html": "4a6b290aeb4a88c908d4a24d6924c338303d293c707c74b8183a3d4a53a5fe66"
+  "pricing/index.html": "9bf61cf86e28e8661f4f446a74c6c0438c40bb6f33f371771144fc343b4f5837",
+  "privacy-policy/index.html": "bb91d80a4c1635ae1b5cb9c7017cac5b01bd5523ef7074cc807b5b544787e113",
+  "resources/index.html": "31c30f85e5c08b1176432fceac693bdee87197cf1c8ed8e2fd703119a05a9c47",
+  "terms-and-conditions/index.html": "27558c3947b1e24a81009d9b633d09aede6f6f7a6b86cf133f0ecd8e752548c3"
 }

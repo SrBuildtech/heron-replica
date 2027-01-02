@@ -1,39 +1,43 @@
-// Each face uses the same 132-unit square. Project points before stroking
-// to keep the line weight constant across all three planes.
-const faces = [
+// The glyph contours share edges. Each counter is a hole in the same path.
+const letters = [
   {
-    letter: 'S',
-    project: (x, y) => [28 + x, 84 + (x + 2*y)*76/132],
-    strokes: [[[100,42],[100,29],[32,29],[32,66],[100,66],[100,103],[32,103],[32,90]]]
+    name: 'S',
+    project: (x,y) => [28 + 1.32*x, 84 + .76*x + 1.52*y],
+    contours: [
+      [[0,0],[100,0],[100,20],[26,20],[26,40],[100,40],
+       [100,100],[0,100],[0,80],[74,80],[74,60],[0,60]]
+    ]
   },
   {
-    letter: 'R',
-    project: (x, y) => [160 + x - y, 8 + (x + y)*76/132],
-    strokes: [[[35,105],[35,27],[98,27],[98,65],[35,65]], [[65,65],[103,105]]]
+    name: 'R',
+    project: (x,y) => [28 + 1.32*(x+y), 84 + .76*(y-x)],
+    contours: [
+      [[0,0],[100,0],[100,60],[73,60],[100,100],[68,100],
+       [41,60],[26,60],[26,100],[0,100]],
+      [[26,20],[74,20],[74,40],[26,40]]
+    ]
   },
   {
-    letter: 'B',
-    project: (x, y) => [160 + x, 160 + (2*y - x)*76/132],
-    strokes: [[[32,29],[91,29],[99,37],[99,58],[91,66],[100,74],[100,95],[92,103],[32,103],[32,29]], [[32,66],[91,66]]]
+    name: 'B',
+    project: (x,y) => [160 + 1.32*x, 160 - .76*x + 1.52*y],
+    contours: [
+      [[0,0],[100,0],[100,39],[84,50],[100,61],[100,100],[0,100]],
+      [[26,20],[74,20],[74,40],[26,40]],
+      [[26,60],[74,60],[74,80],[26,80]]
+    ]
   }
 ]
 
-function path(points, project) {
-  return 'M' + points.map(point => project(...point).map(n => +n.toFixed(2)).join(' ')).join('L')
+function glyph({name, project, contours}) {
+  const d = contours.map(points => 'M' + points.map(point =>
+    project(...point).map(value => +value.toFixed(2)).join(' ')
+  ).join('L') + 'Z').join('')
+  return `<g data-letter="${name}">
+    <path class="footer-logo-path" fill="#fa3600" d="${d}"/>
+    <path class="footer-logo-stroke" fill="none" stroke="currentColor" stroke-width="9" pointer-events="none" d="${d}"/>
+  </g>`
 }
 
 export function monogram() {
-  const panels = faces.map(({project}) =>
-    `<path class="footer-logo-path" d="${path([[0,0],[132,0],[132,132],[0,132]],project)}Z"/>`
-  )
-  const letters = faces.map(({letter, project, strokes}) =>
-    `<path data-letter="${letter}" d="${strokes.map(line => path(line,project) + (letter === "B" && line.length > 2 ? "Z" : "")).join('')}"/>`
-  )
-  return `<svg class="footer-logo-svg" role="img" aria-label="SRB" viewBox="0 0 320 320" width="100%" xmlns="http://www.w3.org/2000/svg">
-    <g fill="#fa3600">${panels.join('')}</g>
-    <g class="footer-logo-stroke" fill="none" stroke="currentColor" stroke-width="10" stroke-linecap="butt" pointer-events="none">
-      <path d="M160 8L292 84V236L160 312L28 236V84ZM28 84L160 160L292 84M160 160V312"/>
-      ${letters.join('')}
-    </g>
-  </svg>`
+  return `<svg class="footer-logo-svg" role="img" aria-label="SRB" viewBox="0 0 320 320" width="100%" style="clip-path:polygon(50% .875%,92.66% 25.4375%,92.66% 74.5625%,50% 99.125%,7.34% 74.5625%,7.34% 25.4375%)" fill-rule="evenodd" xmlns="http://www.w3.org/2000/svg">${letters.map(glyph).join('')}</svg>`
 }
