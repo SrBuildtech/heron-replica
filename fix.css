@@ -8,3 +8,4 @@
 .footer-img-inner .footer-img-item.hidden-dsk{display:none!important}
 .footer-img-inner .ink-mask-img.main{visibility:visible!important;opacity:1!important}
 .footer-img-inner .ink-mask-img.main img{object-fit:contain}
+.about-team-item .team-rest{filter:grayscale(1)}

@@ -12,4 +12,8 @@ The Contact, Resources and Terms routes use saved Webflow markup and shared loca
 
 ## Product, pricing and policy pages
 
-The Chat Widget, Dashboard, Pricing, Privacy Policy and Cookie Policy pages are static exports. The Chat Widget uses four Dashboard illustrations in place of missing files (Illust 23, 26, 24 and 27). About Us and individual resource articles still link to the original site. The product demonstrations do not provide live AI services.
+The Chat Widget, Dashboard, Pricing, Privacy Policy and Cookie Policy pages are static exports. The Chat Widget uses four Dashboard illustrations in place of missing files (Illust 23, 26, 24 and 27). Individual resource articles still link to the original site. The product demonstrations do not provide live AI services.
+
+## About Us
+
+The saved About Us page is available at /about-us/. Six default team photos were absent from the export. Each card uses a grayscale version of its own supplied hover portrait at rest.
