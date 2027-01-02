@@ -23,3 +23,23 @@ The Chat Widget, Dashboard, Pricing, Privacy Policy and Cookie Policy pages are 
 ## About Us
 
 The saved About Us page is available at /about-us/. Six default team photos were absent from the export. Each card uses a grayscale version of its own supplied hover portrait at rest.
+
+## Static site build
+
+Run `npm test` with Node 22 or newer to build and verify the site. Run
+`python3 -m http.server 3000 -d dist` to preview it. Vercel builds with
+`npm run build` and publishes only `dist/`.
+
+Each file in `src/pages` orders the render functions for one route. Shared
+layout, navigation, calls to action and policy content live in
+`src/components`. Edit individual blocks in `src/sections/<route>`.
+The renderer joins markup without extra spaces because text splitting and
+inline layout depend on the exact DOM. Use only trusted static values.
+
+Numbered stylesheets in `src/styles` run in cascade order. The build keeps
+the existing animation runtime, fonts, graphics and script load order.
+The asset exclusions in `.vercelignore` are literal relative paths.
+
+The checksums in `scripts/baseline.json` protect the ten routes and their
+assets against drift from revision 6a89173. For intentional visual changes,
+review the rendered result before updating the affected checksums.
