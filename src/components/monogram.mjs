@@ -34,7 +34,7 @@ function glyph({name, project, contours}) {
   ).join('L') + 'Z').join('')
   return `<g data-letter="${name}">
     <path class="footer-logo-path" fill="#fa3600" d="${d}"/>
-    <path class="footer-logo-stroke" fill="none" stroke="currentColor" stroke-width="9" pointer-events="none" d="${d}"/>
+    <path class="footer-logo-stroke" fill="none" stroke="currentColor" stroke-width="9" stroke-linejoin="round" pointer-events="none" d="${d}"/>
   </g>`
 }
 
