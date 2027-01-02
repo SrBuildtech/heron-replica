@@ -16,22 +16,14 @@ export function footer(route) {
                 `</div>`,
                 `<div class="footer-form-wrap">`,
                   `<div class="footer-form-inner">`,
-                    `<div class="footer-form w-form">`,
-                      route === "terms-and-conditions" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3bb6" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "resources" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a6979d98fb134c4a1a244d4" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "privacy-policy" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3bac" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "pricing" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3ba2" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "home" ? `<form class="footer-form-main">Newsletter unavailable in this preview` :
-                        route === "dashboard" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3ba3" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "cookie-policy" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3bb7" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "contact-us" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3ba8" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        route === "chat-widget" ? `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3ba4" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview` :
-                        `<form aria-label="Footer Form" class="footer-form-main w-node-ec209fda-4140-b2bf-5394-7c1f4ef331a0-4ef3318a" data-name="Footer Form" data-wf-element-id="ec209fda-4140-b2bf-5394-7c1f4ef331a0" data-wf-page-id="6a4b5161f0d11f1602cc3ba9" id="footer-form" method="get" name="wf-form-Footer-Form">Newsletter unavailable in this preview`,
-                      `</form>`,
-                      `<div aria-label="Footer Form failure" class="w-form-fail" role="region" tabindex="-1">`,
-                        `<div>Oops! Something went wrong while submitting the form.`,
-                        `</div>`,
+                    `<div class="newsletter" role="group" aria-label="Newsletter">`,
+                      `<label class="footer-form-label txt txt-font-mono txt-12" for="newsletter-email">SUBSCRIBE</label>`,
+                      `<p class="txt txt-16">Sign up for occasional updates from SR BUILD TECH.</p>`,
+                      `<div class="newsletter-row">`,
+                        `<input id="newsletter-email" type="email" autocomplete="email" aria-label="Newsletter email" placeholder="Enter your email" aria-describedby="newsletter-note"/>`,
+                        `<button type="button" aria-label="Subscribe" popovertarget="newsletter-note">→</button>`,
                       `</div>`,
+                      `<div id="newsletter-note" popover>Newsletter signups are unavailable in this preview. No email was saved.</div>`,
                     `</div>`,
                   `</div>`,
                   `<div class="line line-vertical left top">`,

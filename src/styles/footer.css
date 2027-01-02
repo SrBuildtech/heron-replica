@@ -17,7 +17,7 @@
   height: 100%;
   min-width: 0 !important;
   max-width: 100%;
-  object-fit: fill;
+  object-fit: contain;
 }
 .footer-title {
   font-size: 3.5rem;
@@ -33,4 +33,47 @@
 }
 @media (max-width: 767px) {
   .footer-title { font-size: 2.8rem; }
+}
+
+/* Keep the newsletter aligned with the footer grid at each breakpoint. */
+.footer-form-wrap { padding: 0; }
+.newsletter { padding-top: 1.6rem; color: var(--content--granite-gray); }
+.newsletter label { display: block; margin: 0 1.6rem 1.8rem; }
+.newsletter p { margin: 0 1.6rem 3.6rem; }
+.newsletter-row {
+  display: flex;
+  border-top: var(--size--border) solid var(--content--disable);
+}
+.newsletter-row input, .newsletter-row button {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  height: 4.8rem;
+  color: var(--content--primary);
+  font: inherit;
+  font-size: 1.8rem;
+  outline-offset: -3px;
+}
+.newsletter-row input { flex: 1; min-width: 0; padding: 0 1.5rem; }
+.newsletter-row button {
+  width: 4.8rem;
+  border-left: var(--size--border) solid var(--content--disable);
+  color: var(--content--granite-gray);
+  font-size: 2.2rem;
+  cursor: pointer;
+  transition: background-color .25s, color .25s;
+}
+.newsletter-row button:is(:hover, :focus-visible, [aria-expanded=true]) {
+  color: white;
+  background: var(--content--brand);
+}
+#newsletter-note {
+  width: min(34rem, 90vw);
+  padding: 2rem;
+  border: 1px solid var(--content--disable);
+  font-size: 1.6rem;
+}
+.footer-logo-stroke { pointer-events: none; }
+@media (max-width: 991px) {
+  .newsletter-row input, .newsletter-row button { min-height: 44px; font-size: 16px; }
 }
