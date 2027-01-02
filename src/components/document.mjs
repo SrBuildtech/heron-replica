@@ -50,7 +50,7 @@ export function document(route) {
 `,
       `<html class="w-mod-js" data-wf-page="${pages[route].id}" data-wf-site="6a4b5161f0d11f1602cc3bbf" lang="en">`,
       `<head>`,
-        `<link href="data:," rel="icon"/>`,
+        `<link href="/assets/srb-header.svg" rel="icon" type="image/svg+xml" sizes="any"/>`,
         `<meta content="noindex,nofollow" name="robots"/>`,
         `<meta content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; form-action 'none'; object-src 'none'; base-uri 'none'" http-equiv="Content-Security-Policy"/>`,
         `<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>`,
